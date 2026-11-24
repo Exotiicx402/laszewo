@@ -47,4 +47,6 @@
 @media(max-width:700px){.show-city{gap:8px}.show-info{min-width:0}.show-city strong{font-size:18px}.show-row{gap:14px}.near-badge{font-size:12px}.show-row .show-action{font-size:12px}.live .location-status{font-size:14px}}
 
 /* Logo-only separator: no invented brand copy. Equal halves keep the loop seamless. */
+main{overflow-x:clip}
+.ticker{position:relative;z-index:2;width:104%;margin-inline:-2%;transform:rotate(-1.5deg)}
 .ticker>div{width:max(200%,2304px);justify-content:space-around;gap:0}
