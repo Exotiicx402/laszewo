@@ -48,5 +48,7 @@
 
 /* Logo-only separator: no invented brand copy. Equal halves keep the loop seamless. */
 main{overflow-x:clip}
-.ticker{position:relative;z-index:2;width:104%;margin-inline:-2%;transform:rotate(-1.5deg)}
+/* Overlap the photo by the tilt's rise so no page background shows above the strip. */
+.ticker{position:relative;z-index:2;width:104%;margin-inline:-2%;margin-top:calc(-1.4vw - 2px);transform:rotate(-1.5deg)}
+.hero h1{bottom:max(48px,3vw)}
 .ticker>div{width:max(200%,2304px);justify-content:space-around;gap:0}
